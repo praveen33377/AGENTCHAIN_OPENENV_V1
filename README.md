@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: Customer Support Triage OpenEnv
 emoji: robot
@@ -147,3 +148,7 @@ Do not store tokens in committed files; keep them in the Space secrets UI.
 
 - Designed to win by meeting all criteria: realistic domain, 3 graded tasks, partial reward, non-binary signal, full API, container deployment, reproducible baseline.
 - This setup is extensible to production by adding session IDs, authentication, dynamic tickets, and richer scoring.
+=======
+# AGENTCHAIN_OPENENV_V1
+A real-world customer support environment
+>>>>>>> 2a80a340ccc73134eed3f907516a7eababb3044c
