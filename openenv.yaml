@@ -1,0 +1,17 @@
+name: customer-support-triage
+version: 0.1.0
+description: "OpenEnv environment simulating real-world customer support triage and planning"
+author: "Your Name"
+license: MIT
+api:
+  type: openenv
+  version: 1.0
+entrypoint: openenv_env.py
+models:
+  observation: Observation
+  action: Action
+  reward: Reward
+implements:
+  - step
+  - reset
+  - state
